@@ -1,0 +1,2 @@
+// Optional PostHog public project token for this installation.
+const String projectToken = '';
